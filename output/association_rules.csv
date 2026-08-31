@@ -1,0 +1,7 @@
+rule,support,confidence,lift
+frankfurter → other vegetables,0.0051,0.1363,1.12
+other vegetables → frankfurter,0.0051,0.0421,1.12
+yogurt → sausage,0.0057,0.0669,1.11
+sausage → yogurt,0.0057,0.0952,1.11
+soda → sausage,0.0059,0.0613,1.01
+sausage → soda,0.0059,0.0986,1.01
