@@ -193,7 +193,7 @@ The application will open in your browser.
 ## Streamlit Application
 
 **Live Demo:**
-Add your deployed Streamlit URL here after deployment.
+https://market-basket-analysis-vallideivanai.streamlit.app/
 
 ---
 
